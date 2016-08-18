@@ -5,3 +5,5 @@ Logging in is the same as creating a session, which connects a user to a client 
 Client ids and users have a one-to-one relationship. So logging in via a different web socket will close the old session as well as creating a new one.
 
 When the login status of a client changes, notice is sent to the client. And when a login attempt fails, notice of the failure is sent as well.
+
+The server-side api for users is mostly just the function get-session-user, which takes a client id and returns a user or nil. But the users and sessions atoms can also be updated when replacing a user or session with an updated value through the use of swap!.
