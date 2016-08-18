@@ -1,4 +1,4 @@
-[source](https://github.com/tiples/welcome/blob/master/src/clj/tiples/users.clj)
+[users.clj source](https://github.com/tiples/welcome/blob/master/src/clj/tiples/users.clj)
 
 The users namespace defines two record types, user and session, where users have names and passwords and sessions have client ids and names. Users are accessible by name; sessions are accessible by both name and client id. Client ids identify web socket channels, so messages are sent and received via the channel identified by the client id. Additionally, when a web socket is opened, a unique client id is created and when it is closed notice is given for that client id.
 
