@@ -12,4 +12,4 @@ The server-side api for users is just two functions:
 * get-session-user, which takes a client id and returns a user or nil, and
 * broadcast!, which takes a message id and message data and sends the message to all logged in users. This is in contrast to tiples.core/broadcast!, which sends a message to all clients.
 
-But the users and sessions atoms can also be updated when replacing a user or session with an updated value through the use of swap!.
+In addition, the users and sessions atoms can also be updated when replacing a user or session with an updated value through the use of swap!.
