@@ -8,4 +8,8 @@ Client ids and users have a one-to-one relationship. So logging in via a differe
 
 When the login status of a client changes, notice is sent to the client. And when a login attempt fails, notice of the failure is sent as well.
 
-The server-side api for users is mostly just the function get-session-user, which takes a client id and returns a user or nil. But the users and sessions atoms can also be updated when replacing a user or session with an updated value through the use of swap!.
+The server-side api for users is just two functions:
+* get-session-user, which takes a client id and returns a user or nil, and
+* broadcast!, which takes a message id and the message data and sends the message to all logged in users. 
+
+But the users and sessions atoms can also be updated when replacing a user or session with an updated value through the use of swap!.
