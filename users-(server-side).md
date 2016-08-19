@@ -14,13 +14,19 @@ The server-side api for users is just two functions:
 
 In addition, the users, sessions and common-data atoms can also be accessed.
 
+### Capabilities
+
+There can be different types of clients with different capabilities. For example, only some types of client support chat.
+
+On login, the client provides a sequence with a key for each supported capability. The response to a successful login contains the common and private user data associated with those keys. 
+
 ### Messages Processed
 * :users/login - Validate the given user/password, create a session.
 * :users/logout - Drop the session associated with the web socket.
 * :chsk/uidport-close - Drop the session associated with the closed web socket.
 
 ### Response Messages returned
-* :users/logged-in - On login, this message returns the common and private user data. On logout, nil is returned.
+* :users/logged-in - On login, this message returns the common and private user data appropriate for the capabilities of the client. On logout, nil is returned.
 
 ### Broadcast Messages
-* :users/logged-in-notice - When a session is created or dropped, this message holds a true or false respectively.
+* :users/logged-in-notice - When a session is created or dropped, this message holds the capability sequence or the empty sequence, respectively.
