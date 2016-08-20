@@ -18,7 +18,7 @@ In addition, the users, sessions and common-data atoms can also be accessed.
 
 There can be different types of clients with different capabilities. For example, only some types of client support chat.
 
-On login, the client provides a sequence with a key for each supported capability. The response to a successful login contains the common and private user data associated with those keys. 
+Capabilities are derived from the keys of each user's private data. The response to a successful login contains the user's private data and the common data associated with those keys. 
 
 ### Messages Processed
 * :users/login - Validate the given user/password, create a session.
@@ -29,4 +29,4 @@ On login, the client provides a sequence with a key for each supported capabilit
 * :users/logged-in - On login, this message returns the common and private user data appropriate for the capabilities of the client. On logout, nil is returned.
 
 ### Broadcast Messages
-* :users/logged-in-notice - When a session is created or dropped, this message holds the capability sequence or the empty sequence, respectively.
+* :users/logged-in-notice - When a session is created or dropped, this message holds the capabilities or nil, respectively.
