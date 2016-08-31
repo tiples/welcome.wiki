@@ -4,3 +4,4 @@ The tiples/welcome project is a composable demo application for tiples and build
 
 * [Adding a new Tab/Capability](https://github.com/tiples/welcome/wiki/Adding-a-new-Tab-Capability)
 * [Demo Data](https://github.com/tiples/welcome/wiki/Demo-Data)
+* [Creating a Tab/Capability](https://github.com/tiples/welcome/wiki/Creating-a-Tab-Capability)
