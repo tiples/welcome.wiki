@@ -1,4 +1,4 @@
-There are three files which need to be changed to add a new tab to the welcome demo:
+There are three files which need to be changed to add a new tab/capability to the welcome demo:
 [demo.clj](https://github.com/tiples/welcome/blob/master/src/demo.clj),
 [index.cljs.hl](https://github.com/tiples/welcome/blob/master/src/index.cljs.hl) and
 [welcome/demo.clj](https://github.com/tiples/welcome/blob/master/src/index.cljs.hl)
