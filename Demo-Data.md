@@ -11,6 +11,9 @@ Account initialization is handled by
                                   :contacts {}})
     (users/add-user! "Kris" "kris" {:welcome {:full-name "Kris Kringle"}})
 
+The data provided is the account name and password and the user data (possibly empty)
+for all the tabs/capabilities the user can access.
+
 #Contacts Data
 
 The initial data for the contacts tab/capability is handled by 
