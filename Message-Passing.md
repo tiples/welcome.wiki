@@ -22,6 +22,9 @@ the **delete-contact** function is called when a contact is to be deleted.
 The message is a vector with a keyword id of **:contacts/delete**
 and content **{:contact contact}**.
 
+In [contacts/server.clj](https://github.com/tiples/welcome/blob/master/src/contacts/server.clj)
+**defmethod** is used to receive and process these messages.
+
     (defmethod tiples/event-msg-handler :contacts/delete
       [{:as ev-msg :keys [event id ?data ring-req ?reply-fn send-fn]}]
       (let [client-id (:client-id ev-msg)
