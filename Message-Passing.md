@@ -11,3 +11,10 @@ using a keyword id that is part of every message. Using multimethods this way ma
 program composition reasonably simple, as the client and server logic for each tab need
 only use defmethod to receive the messages intended for them.
 
+#Client -> Server
+
+#Server -> Client
+
+#Server -> All Clients
+
+#Server -> All Privileged Users
