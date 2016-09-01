@@ -32,6 +32,9 @@ In [contacts/server.clj](https://github.com/tiples/welcome/blob/master/src/conta
         ...
         ))
 
+Note that **client-id** is included in the event holding the message. This
+identifies the client which sent the message and can be used to return a response when appropriate.
+
 #Server -> Client
 
 #Server -> All Privileged Users
