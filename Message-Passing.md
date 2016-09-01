@@ -5,3 +5,9 @@ provides the underlying support for websockets which
 [tiples/server.clj](https://github.com/tiples/welcome/blob/master/src/tiples/server.clj) and
 [tiples/users.clj](https://github.com/tiples/welcome/blob/master/src/tiples/users.clj)
 build on.
+
+When a message is received by a client or server, a multimethod is used to dispatch it 
+using a keyword id that is part of every message. Using multimethods this way makes
+program composition reasonably simple, as the client and server logic for each tab need
+only use defmethod to receive the messages intended for them.
+
