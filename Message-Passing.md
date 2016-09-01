@@ -15,6 +15,4 @@ only use defmethod to receive the messages intended for them.
 
 #Server -> Client
 
-#Server -> All Clients
-
 #Server -> All Privileged Users
