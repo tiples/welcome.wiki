@@ -1,4 +1,4 @@
-Message passing via websockets is the core concepts behind tiples.
+Message passing via websockets is the core concept behind tiples.
 [Sente](https://github.com/ptaoussanis/sente)
 provides the underlying support for websockets which
 [tiples/client.cljs](https://github.com/tiples/welcome/blob/master/src/tiples/client.cljs),
