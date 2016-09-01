@@ -13,7 +13,7 @@ only use defmethod to receive the messages intended for them.
 
 #Client -> Server
 
-In [contacts/client.cljs.hl](https://github.com/tiples/welcome/blob/master/src/contacts/client.cljs.hl)
+In [contacts/client.cljs.hl](https://github.com/tiples/welcome/blob/master/src/contacts/client.cljs.hl),
 the **delete-contact** function is called when a contact is to be deleted.
 
     (defn delete-contact [contact]
@@ -22,7 +22,7 @@ the **delete-contact** function is called when a contact is to be deleted.
 The message is a vector with a keyword id of **:contacts/delete**
 and content **{:contact contact}**.
 
-Then in [contacts/server.clj](https://github.com/tiples/welcome/blob/master/src/contacts/server.clj)
+Then in [contacts/server.clj](https://github.com/tiples/welcome/blob/master/src/contacts/server.clj),
 **defmethod** is used to intercept and process these messages.
 
     (defmethod tiples/event-msg-handler :contacts/delete
@@ -37,13 +37,13 @@ identifies the client which sent the message and can be used to return a respons
 
 #Server -> Client
 
-In [tiples/users.clj](https://github.com/tiples/welcome/blob/master/src/tiples/users.clj)
+In [tiples/users.clj](https://github.com/tiples/welcome/blob/master/src/tiples/users.clj),
 when a **:users/login** message is received which does not contain a valid user name/password,
 a **:users/login-error** message is sent back to the client.
 
     (tiples/chsk-send! client-id [:users/login-error nil])
 
-Then in [tiples/login.cljs.hl](https://github.com/tiples/welcome/blob/master/src/tiples/login.cljs.hl)
+Then in [tiples/login.cljs.hl](https://github.com/tiples/welcome/blob/master/src/tiples/login.cljs.hl),
 **defmethod** is used to intercept and process these messages.
 
     (defmethod tiples/chsk-recv :users/login-error
