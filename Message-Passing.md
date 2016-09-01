@@ -51,4 +51,20 @@ Then in [tiples/login.cljs.hl](https://github.com/tiples/welcome/blob/master/src
                ...
                )
 
+In this case, **?data** is nil.
+
 #Server -> All Privileged Users
+
+In [contacts/server.clj](https://github.com/tiples/welcome/blob/master/src/contacts/server.clj),
+when a contact has been added, a **:contacts/added** message is sent to all logged-in users
+which have access to the contacts tab.
+
+    (users/broadcast! :contacts/added contact)
+
+Clients use **defmethod** to intercept and process these messages 
+the same way they intercept and process other message.
+
+    (defmethod tiples/chsk-recv :contacts/added
+               [id contact]
+               ...
+               )
