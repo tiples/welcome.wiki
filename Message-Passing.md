@@ -13,6 +13,15 @@ only use defmethod to receive the messages intended for them.
 
 #Client -> Server
 
+In [contacts/client.cljs.hl](https://github.com/tiples/welcome/blob/master/src/contacts/client.cljs.hl)
+the **delete-contact** function is called when a contact is to be deleted.
+
+    (defn delete-contact [contact]
+          (tiples/chsk-send! [:contacts/delete {:contact contact}]))
+
+The message is a vector with a keyword id of **:contacts/delete**
+and content **{:contact contact}**.
+
 #Server -> Client
 
 #Server -> All Privileged Users
