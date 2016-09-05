@@ -11,17 +11,13 @@ contains the following:
         [tiples.login :as login]))
 
     (def do-welcome
-      (div
-        :css {:display "none"}
-        :toggle (cell= (= login/reroute "welcome"))
-        (h2 (text "Hello ~{(:full-name (:welcome login/user-data))}."))))
+      (h2 (text "Hello ~{(:full-name (:welcome login/user-data))}.")))
 
     (defmethod login/add-element :welcome [_] (do-welcome))
 
 The **add-element** method creates the DOM elements to be displayed. In effect, all the DOM
-elements of all the tabs are created when the page is loaded. But the tab is only active when
-the Javelin cell **reroute** is equal to "welcome". Toggle is used to make the tab visible when
-it is active and invisible otherwise.
+elements of all the tabs are created when the page is loaded. But the tab is only visible when
+the user has selected it.
 
 #Server Side
 
