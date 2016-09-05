@@ -16,9 +16,9 @@ contains the following:
         :toggle (cell= (= login/reroute "welcome"))
         (h2 (text "Hello ~{(:full-name (:welcome login/user-data))}."))))
 
-    (login/add-element do-welcome)
+    (defmethod login/add-element :welcome [_] (do-welcome))
 
-The **add-element** function creates the DOM elements to be displayed. In effect, all the DOM
+The **add-element** method creates the DOM elements to be displayed. In effect, all the DOM
 elements of all the tabs are created when the page is loaded. But the tab is only active when
 the Javelin cell **reroute** is equal to "welcome". Toggle is used to make the tab visible when
 it is active and invisible otherwise.
