@@ -47,4 +47,4 @@ access those capabilities. This is done in the welcome/demo.clj file.
     (users/add-user! "Kris" "kris" {:welcome {:full-name "Kris Kringle"}
                                     :profile {}})
 
-In this case, everyone can access all capabilities except for Kris, who can not access contacts. (Kris is an alleged cyber bully, threatening to expose people who got coal in their Christmas stockings.)
+In this case, everyone can access all capabilities except for Kris, who can not access contacts. (Kris is an alleged cyber bully, who has been known to threaten to expose people who got coal in their Christmas stockings.)
